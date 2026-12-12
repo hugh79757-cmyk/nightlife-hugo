@@ -1,0 +1,13 @@
+# Nightlife Guide
+
+## Introduction
+Discover bars, clubs, and nightlife districts in major cities. Find local tips, dress codes, and safe late-night travel advice.
+
+## Main paths
+- `/` — Home
+- `/posts/` — All articles
+- `/sitemap.xml` — Full URL index
+- `/llms.txt` — This file
+
+## Citation
+Please cite the source URL (https://nightlife.techpawz.com/) when referencing content from this site.
